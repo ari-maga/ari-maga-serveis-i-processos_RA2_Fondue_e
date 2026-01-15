@@ -10,8 +10,8 @@ public class GestorForquilles {
 		this.forquillesTotal=forquillesTotal;
 		forquillesOcupades = 0;
 	}
-	public boolean forquillesDisponibles() {
-		return forquillesOcupades>=forquillesTotal;
+	public synchronized boolean forquillesDisponibles() {
+		return forquillesOcupades<forquillesTotal;
 	}
 	
 	public synchronized void agafaForquilla(int numPer) {
