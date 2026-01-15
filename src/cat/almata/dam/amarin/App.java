@@ -29,6 +29,7 @@ public class App {
 		 * algunes persones solament menjaran carn, o formatge o ambdues.
 		 * 
 		 * e) Feu la mateixa adaptació per al programa c.
+		 * fadsfadsfsadfsd
 		 */
 		int numForquillesCarn = 3;
 		int numForquillesFormatge = 3;
